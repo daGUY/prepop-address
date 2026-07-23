@@ -1,9 +1,7 @@
 # Prepopulated Address Fields
-* By James Scariati
-* May 2015
-
-## Description
 Request the user's location and then prepopulate their address in a form.
+
+**[Demo](https://daguy.github.com/prepop-address)**
 
 ## Dependencies
 * [jQuery](http://jquery.com)
